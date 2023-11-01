@@ -1,0 +1,1 @@
+HI-Mach (Hypersonic Impact Method for Aerodynamics and Convective Heating) is a rapid, unstructured, hypersonic impact panel code currently being developed by the [AeroLab](aerolab.usu.edu) at Utah State University.
