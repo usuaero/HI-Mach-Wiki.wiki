@@ -1,4 +1,4 @@
-There are multiple fortran compiler suites available for Windows that when installed correctly can compile Machline. The following instructions are for the simplest installation that we are aware of but is not the only way to install Machline.
+There are multiple fortran compiler suites available for Windows that when installed correctly can compile HI-Mach. The following instructions are for the simplest installation that we are aware of but is not the only way to install HI-Mach.
 
 ## Step 1: Install TDM-GCC
 Download the TDM-GCC installer for 32 and 64 bit systems found [here](https://jmeubank.github.io/tdm-gcc/download/)
