@@ -86,3 +86,19 @@ The available options for these parameters are as follows:
 | area | float | optional | non-negative | 1.0 | Reference area for non-dimensionalizing reported aerodynamic coefficients. |
 | length | float | optional | non-negative | 1.0 | Reference length for non-dimensionalizing reported aerodynamic coefficients. |
 | CG | vector | optional | arbitrary | [0.0, 0.0, 0.0] | Center of gravity location described in mesh coordinates. The reported moment coefficients will be about this point. |
+
+## Solver
+The solver section specifies how HI-Mach is to solve pressures on the body:
+
+```json
+{
+...
+    "solver": {
+        "windward_method" : <WINDWARD METHOD>,
+        "leeward_method" : <LEEWARD METHOD>,
+        "shielding_effects" : <SHIELDING EFFECTS>,
+        "base_pressure" : <BASE PRESSURE METHOD>
+    },
+...
+}
+```
