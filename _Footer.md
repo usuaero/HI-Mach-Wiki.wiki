@@ -1,1 +1,1 @@
-[Home](Home) | [Installation](Installation)
+[Home](Home) | [Installation](Installation) | [Input File Structure](Input-File-Structure)
