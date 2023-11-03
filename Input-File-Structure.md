@@ -56,3 +56,29 @@ The available options for each of these parameters are as follows:
 | freestream_velocity | list of floats | required | arbitrary | N/A | Oncoming freestream velocity direction expressed in the mesh (global) coordinate system. The magnitude of the vector has no effect on the solution. |
 | gamma | float | optional | arbitrary | 1.4 | Freestream ratio of specific heats. |
 | mach_number | float | required | greater than 1.0 | N/A | Freestream Mach number. |
+
+### Geometry
+The geometry section tells HI-Mach where the mesh is stored and how it should be treated. It is structured as follows: 
+
+```json
+{
+...
+    "geometry": {
+        "file": <PATH TO MESH FILE>,
+        "mirror_about" : <MIRROR PLANE>,
+        "reference": {
+            "area": <AREA>,
+            "length": <LENGTH>,
+            "CG": [<CENTER X>, <CENTER Y>, <CENTER Z>]
+        }
+    },
+...
+}
+```
+
+The available options for these parameters are as follows:
+
+| Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
+| --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
+| file | string | required | arbitrary | N/A | Path to the mesh file (relative to the current working directory, not the location of the HI-Mach executable). The allowable mesh file types are described in [Meshes](Meshes). |
+| mirror_about | string | optional | xy, xz, yz | | Allows the geometry to be mirrored about one of the cardinal coordinate planes within MachLine so that the user only has to input half of the mesh. This also leads to computational savings in some cases. |
