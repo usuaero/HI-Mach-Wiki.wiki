@@ -82,3 +82,7 @@ The available options for these parameters are as follows:
 | --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
 | file | string | required | arbitrary | N/A | Path to the mesh file (relative to the current working directory, not the location of the HI-Mach executable). The allowable mesh file types are described in [Meshes](Meshes). |
 | mirror_about | string | optional | xy, xz, yz | | Allows the geometry to be mirrored about one of the cardinal coordinate planes within MachLine so that the user only has to input half of the mesh. This also leads to computational savings in some cases. |
+| reference | | optional | | | |
+| area | float | optional | non-negative | 1.0 | Reference area for non-dimensionalizing reported aerodynamic coefficients. |
+| length | float | optional | non-negative | 1.0 | Reference length for non-dimensionalizing reported aerodynamic coefficients. |
+| CG | vector | optional | arbitrary | [0.0, 0.0, 0.0] | Center of gravity location described in mesh coordinates. The reported moment coefficients will be about this point. |
