@@ -55,7 +55,7 @@ The available options for each of these parameters are as follows:
 | --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
 | freestream_velocity | list of floats | required | arbitrary | N/A | Oncoming freestream velocity direction expressed in the mesh (global) coordinate system. The magnitude of the vector has no effect on the solution. |
 | gamma | float | optional | arbitrary | 1.4 | Freestream ratio of specific heats. |
-| mach_number | float | required | greater than 1.0 | N/A | Freestream Mach number. |
+| mach_number | float | required | > 1.0 | N/A | Freestream Mach number. |
 
 ### Geometry
 The geometry section tells HI-Mach where the mesh is stored and how it should be treated. It is structured as follows: 
