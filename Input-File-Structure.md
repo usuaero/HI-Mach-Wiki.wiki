@@ -49,5 +49,10 @@ The flow section describes the freestream flow into which the mesh is inserted. 
 }
 ```
 
+The available options for each of these parameters are as follows:
 
-
+| Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
+| --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
+| freestream_velocity | list of floats | required | arbitrary | N/A | Oncoming freestream velocity direction expressed in the mesh (global) coordinate system. The magnitude of the vector has no effect on the solution. |
+| gamma | float | optional | arbitrary | 1.4 | Freestream ratio of specific heats. |
+| mach_number | float | required | greater than 1.0 | N/A | Freestream Mach number. |
