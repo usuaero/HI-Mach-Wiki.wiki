@@ -30,5 +30,24 @@ example_input.json
 }
 ```
 
+## Input Specification
+As shown above, HI-Mach input files have four main parts: flow, geometry, solver, and output. We will describe each of these and the options available in turn.
+
+For nested settings (such as ```"reference"``` under ```"geometry"```), if a parent is not specified, then all its children will adopt the default values. All settings which have no default must be specified.
+
+### Flow
+The flow section describes the freestream flow into which the mesh is inserted. It is structured as follows:
+
+```json
+{
+    "flow" : {
+        "freestream_velocity" : [<X VELOCITY>, <Y VELOCITY>, <Z VELOCITY>],
+        "mach_number" : <MACH>,
+        "gamma" : <GAMMA>
+    },
+...
+}
+```
+
 
 
