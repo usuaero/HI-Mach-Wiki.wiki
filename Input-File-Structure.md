@@ -5,3 +5,30 @@ HI-Mach uses the common JSON file format for input. JSON files have a nested dic
 
 example_input.json
 
+```json
+{
+    "flow": {
+        "freestream_direction": [ 100.0, 0.0, -10.0 ],
+        "mach_number" : 6.5,
+        "gamma" : 1.4
+
+    },
+    "geometry": {
+        "file": "my_swept_wing.vtk",
+        "reference": {
+            "area": 1.0
+        }
+    },
+    "solver": {
+        "windward_method" : "modified-newtonian",
+        "leeward_method" : "prandtl-meyer",
+    },
+    "output": {
+        "body_file": "swept_wing_result.vtk",
+        "report_file": "report.json"
+    }
+}
+```
+
+
+
