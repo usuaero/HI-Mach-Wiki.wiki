@@ -96,9 +96,46 @@ The solver section specifies how HI-Mach is to solve pressures on the body:
     "solver": {
         "windward_method" : <WINDWARD METHOD>,
         "leeward_method" : <LEEWARD METHOD>,
-        "shielding_effects" : <SHIELDING EFFECTS>,
+        "shielding_effects" : <TRUE OR FALSE>,
         "base_pressure" : <BASE PRESSURE METHOD>
     },
 ...
 }
 ```
+
+The available options for these parameters are as follows:
+| Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
+| --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
+| windward_method | string | optional | modified-newtonian, straight-newtonian | modified-newtonian | Specifies the pressure method to be used in the windward regions of the body |
+| leeward_method | string | optional | prandtl-meyer, none | prandtl-meyer | Specifies the pressure method to be used in the leeward regions of the body |
+| shielding_effects | logical | optional | true, false | true | Specifies whether shielding effects are to be considered in pressure calculations |
+| base_pressure | string | optional | gaubeaud, vacuum, none | Specifies the pressure method to be used in the base regions of the body |
+
+
+## Output
+The output section tells HI-Mach where to store the solver results. It is structured as follows:
+
+```json
+{
+...
+    "output": {
+        "verbose" : <TRUE OR FALSE>,
+        "body_file" : <PATH TO FILE>,
+        "mirrored_body_file" : <PATH TO FILE>,
+        "report_file" : <PATH TO FILE>
+    }
+}
+```
+
+The available options for these parameters are as follows:
+
+| Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
+| --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
+| verbose | logical | optional | true, false | false | Whether solver messages should be written to the terminal during execution. |
+| body_file | string | optional | arbitrary | none | File location where the surface mesh results should be stored. If not given, surface mesh results will not be stored. |
+| mirrored_body_file | string | optional | arbitrary | none | File location where the mirrored surface mesh results should be stored.  If not given, mirrored surface mesh results will not be stored. |
+| report_file | string | optional | arbitrary | none | File location where a report on the output of the solver will be stored. If not given, a report will not be generated. **Must have the .json extension.** |
+
+All these should be paths to the desired file relative to the current working directory, not the location of the HI-Mach executable.
+
+More information on these output options is found in [Outputs](Outputs)
