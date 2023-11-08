@@ -15,3 +15,37 @@ The following data are contained in the body vtk file:
 | theta | Cell | Panel inclination angle. |
 | shielded | Cell | Number of vertices of each windward panel which are shielded by other upstream panels. |
 | separation | Cell | Whether a panel is considered a base region. |
+
+## Report File
+The report file contains general information about the case, how and when it was run, the results and timing, and the input used.
+
+The structure of the report file (assuming the run was successful) is as follows:
+
+```json
+{
+    "info" : {
+        "generated_by" : "HI-Mach (c) 2023 USU Aerolab",
+        "executed" : <EXECUTION DATE AND TIME>
+    },
+    "mesh_info" : {
+        "N_body_panels" : <NUMBER OF PANELS ON THE BODY>,
+        "N_body_vertices" : <NUMBER OF VERTICES ON THE BODY>,
+        "average_characteristic_length" : <AVERAGE CHARACTERISTIC LENGTH (SQUARE ROOT OF PANEL AREA) FOR THE BODY>
+    },
+    "total_forces" : {
+        "Cx" : <TOTAL FORCE IN THE X DIRECTION>,
+        "Cy" : <TOTAL FORCE IN THE Y DIRECTION>,
+        "Cz" : <TOTAL FORCE IN THE Z DIRECTION>
+    },
+    "total_moments" : {
+        "CMx" : <TOTAL MOMENT ABOUT THE X AXIS>,
+        "CMy" : <TOTAL MOMENT ABOUT THE Y AXIS>,
+        "CMz" : <TOTAL MOMENT ABOUT THE Z AXIS>
+    },
+    "input" : {
+        <INPUT AS SUPPLIED TO HI-MACH>
+        ...
+    },
+    "total_runtime" : <TOTAL (WALL) TIME REQUIRED TO RUN MACHLINE>
+}
+```
