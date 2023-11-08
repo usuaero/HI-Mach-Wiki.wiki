@@ -1,6 +1,7 @@
 [Home](Home)
 
 [Getting Started](Getting-Started)
+
 [Installation](Installation)
 
 [Running HI-Mach](Running-HI-Mach)
