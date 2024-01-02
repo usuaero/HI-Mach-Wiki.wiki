@@ -1,7 +1,7 @@
 HI-Mach operates on unstructured meshes and can read in several different formats. HI-Mach can only handle triangular panels. Mesh files containing 
 
 ## Allowable Mesh Types
-HI-Mach is only able to read in ASCII .vtk and .tri files. .stl files may be read in as Binary or ASCII.
+HI-Mach is able to read in ASCII .vtk, .tri, and .stl files in addition to binary .stl files
 
 The following mesh types may be given to HI-Mach:
 
