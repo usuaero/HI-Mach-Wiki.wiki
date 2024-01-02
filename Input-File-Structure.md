@@ -65,6 +65,7 @@ The geometry section tells HI-Mach where the mesh is stored and how it should be
 ...
     "geometry": {
         "file": <PATH TO MESH FILE>,
+        "file_type": <BINARY OR ASCII>,
         "mirror_about" : <MIRROR PLANE>,
         "reference": {
             "area": <AREA>,
@@ -81,7 +82,8 @@ The available options for these parameters are as follows:
 | Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
 | --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
 | file | string | required | arbitrary | N/A | Path to the mesh file (relative to the current working directory, not the location of the HI-Mach executable). The allowable mesh file types are described in [Meshes](Meshes). |
-| mirror_about | string | optional | xy, xz, yz | | Allows the geometry to be mirrored about one of the cardinal coordinate planes within MachLine so that the user only has to input half of the mesh. This also leads to computational savings in some cases. |
+| file_type | string | optional | ascii, binary | ascii | File type with which to read in the mesh file. |
+| mirror_about | string | optional | xy, xz, yz | | Allows the geometry to be mirrored about one of the cardinal coordinate planes within HI-Mach so that the user only has to input half of the mesh. This also leads to computational savings in some cases. |
 | reference | | optional | | | |
 | area | float | optional | non-negative | 1.0 | Reference area for non-dimensionalizing reported aerodynamic coefficients. |
 | length | float | optional | non-negative | 1.0 | Reference length for non-dimensionalizing reported aerodynamic coefficients. |
