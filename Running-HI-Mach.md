@@ -1,7 +1,7 @@
 Once compiled, HI-Mach may be run by executing
 
 ```
-./machline.exe <input_filename>
+./himach.exe <input_filename>
 ```
 from the directory where the HI-Mach executable is stored. Unless the verbosity has been set to False in the input, HI-Mach will then output to the terminal something like the following:
 
