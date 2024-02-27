@@ -53,7 +53,10 @@ The available options for each of these parameters are as follows:
 
 | Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
 | --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
-| freestream_velocity | list of floats | required | arbitrary | N/A | Oncoming freestream velocity direction expressed in the mesh (global) coordinate system. The magnitude of the vector has no effect on the solution. |
+| freestream_direction | list of floats | one of ('freestream_direction', 'alpha', 'C_L') required | arbitrary | N/A | Oncoming freestream velocity direction expressed in the mesh (global) coordinate system. The magnitude of the vector has no effect on the solution. |
+| alpha| float | one of ('freestream_direction', 'alpha', 'C_L') required| arbitrary | N/A | Vehicle angle of attack. If this option is specified, a nose axis and a pitch axis must be provided in the geometry section of the input file |
+| C_L | float | one of ('freestream_direction', 'alpha', 'C_L') required| arbitrary | N/A | Required vehicle lift coefficient. HI-Mach will determine the angle of attack that results in this lift coefficient. If this option is specified, a nose axis and a pitch axis must be provided in the geometry section of the input file |
+| beta | float | optional | arbitrary | 0.0 | Vehicle sideslip angle. Use in conjunction with "alpha" or "C_L" runs, if a non-zero sideslip is desired. If this option is specified, a nose axis and a pitch axis must be provided in the geometry section of the input file |
 | gamma | float | optional | arbitrary | 1.4 | Freestream ratio of specific heats. |
 | mach_number | float | required | > 1.0 | N/A | Freestream Mach number. |
 
