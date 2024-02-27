@@ -150,6 +150,8 @@ More information on these output options is found in [Outputs](Outputs)
 ## Cases
 HI-Mach input files allow for multiple cases to be run on the same geometry in rapid succession. Each case is a separate named JSON dictionary in the cases dictionary. Each case can have a flow dictionary, as specified above. Flow parameters specified in a case override flow parameters provided in the input. Cases also have an attribute that controls whether the results are written out as a .vtk file.
 
+When HI-Mach is run with cases input, the report.json file will include results and run times from each case. If a body_file is specified in the output section, each case will write out a separate .vtk results file, unless "write_case" is specified as false.
+
 ```json
 {
    ...
@@ -168,3 +170,9 @@ HI-Mach input files allow for multiple cases to be run on the same geometry in r
    ...
 }
 ``` 
+Note that each case must have a name. The following options are available for each case. 
+
+| Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
+| --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
+| write_case | logical | optional | true, false | true | Whether a case should have a .vtk results body file written out. |
+| flow | dictionary | optional | arbitrary | none | JSON dictionary of case-specific flow parameters. Structured identically to the flow section described above. |
