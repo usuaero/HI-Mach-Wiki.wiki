@@ -17,8 +17,7 @@ The following data are contained in the body vtk file:
 | separation | Cell | Whether a panel is considered a base region. |
 
 ## Report File
-The report file contains general information about the case, how and when it was run, the results and timing, and the input used.
-
+The report file contains general information about the case, how and when it was run, the results and timing, and the input used. If multiple cases were run, the report file will contain results for each case.
 The structure of the report file (assuming the run was successful) is as follows:
 
 ```json
@@ -35,7 +34,8 @@ The structure of the report file (assuming the run was successful) is as follows
     "total_forces" : {
         "Cx" : <TOTAL FORCE IN THE X DIRECTION>,
         "Cy" : <TOTAL FORCE IN THE Y DIRECTION>,
-        "Cz" : <TOTAL FORCE IN THE Z DIRECTION>
+        "Cz" : <TOTAL FORCE IN THE Z DIRECTION>,
+        "C_L" : <BODY LIFT COEFFICIENT [ONLY PROVIDED IF FREESTREAM FLOW WAS DEFINED BY ALPHA]>
     },
     "total_moments" : {
         "CMx" : <TOTAL MOMENT ABOUT THE X AXIS>,
