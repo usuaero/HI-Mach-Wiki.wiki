@@ -176,3 +176,16 @@ Note that each case must have a name. The following options are available for ea
 | --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
 | write_case | logical | optional | true, false | true | Whether a case should have a .vtk results body file written out. |
 | flow | dictionary | optional | arbitrary | none | JSON dictionary of case-specific flow parameters. Structured identically to the flow section described above. |
+
+### JSON Dictionary File Input
+Anywhere HI-Mach requires a dictionary in the input file, the user has the option of specifying a filepath to another JSON file containing the required dictionary. For example, to supply the geometry settings in a different file, include an attribute called "filename" in the dictionary. HI-Mach will then look for the dictionary in the specified file.
+
+```json
+{
+...
+    "geometry": {
+        "filename": <PATH TO JSON DICTIONARY FILE>,
+    },
+...
+}
+```
