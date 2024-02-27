@@ -152,17 +152,19 @@ HI-Mach input files allow for multiple cases to be run on the same geometry in r
 
 ```json
 {
-...
-    "cases": {
-        "case_1" : {
-           "flow":{
-"mach_number" : 5,
-"C_L" : 0.3, 
-...
-}
-}, "case_2": {
-...
-    },
-...
+   ...
+   "cases": {
+      "case_1" : {
+         "flow":{
+            "mach_number" : 5,
+            "C_L" : 0.3,
+            ...
+         },
+         "write_case": true
+      }, 
+      "case_2": {
+         ...
+      },
+   ...
 }
 ``` 
