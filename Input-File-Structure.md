@@ -91,6 +91,8 @@ The available options for these parameters are as follows:
 | area | float | optional | non-negative | 1.0 | Reference area for non-dimensionalizing reported aerodynamic coefficients. |
 | length | float | optional | non-negative | 1.0 | Reference length for non-dimensionalizing reported aerodynamic coefficients. |
 | CG | vector | optional | arbitrary | [0.0, 0.0, 0.0] | Center of gravity location described in mesh coordinates. The reported moment coefficients will be about this point. |
+| nose_axis | string | required if flow specification given with "alpha" or "C_L"| "x+", "x-", "y+", "y-", "z+", "z-" | N/A | Direction of vector pointing out the nose, specified in mesh (global) coordinates |
+| pitch_axis | string | required if flow specification given with "alpha" or "C_L"| "x+", "x-", "y+", "y-", "z+", "z-" | N/A | Direction of vector about which positive pitch occurs, specified in mesh (global) coordinates |
 
 ## Solver
 The solver section specifies how HI-Mach is to solve pressures on the body:
