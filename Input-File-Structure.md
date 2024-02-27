@@ -146,3 +146,6 @@ The available options for these parameters are as follows:
 All these should be paths to the desired file relative to the current working directory, not the location of the HI-Mach executable.
 
 More information on these output options is found in [Outputs](Outputs)
+
+## Cases
+HI-Mach input files allow for multiple cases to be run on the same geometry in rapid succession. 
