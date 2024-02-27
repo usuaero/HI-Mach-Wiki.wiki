@@ -148,4 +148,21 @@ All these should be paths to the desired file relative to the current working di
 More information on these output options is found in [Outputs](Outputs)
 
 ## Cases
-HI-Mach input files allow for multiple cases to be run on the same geometry in rapid succession. 
+HI-Mach input files allow for multiple cases to be run on the same geometry in rapid succession. Each case is a separate named JSON dictionary in the cases dictionary. Each case can have a flow dictionary, as specified above. Flow parameters specified in a case override flow parameters provided in the input. Cases also have an attribute that controls whether the results are written out as a .vtk file.
+
+```json
+{
+...
+    "cases": {
+        "case_1" : {
+           "flow":{
+"mach_number" : 5,
+"C_L" : 0.3, 
+...
+}
+}, "case_2": {
+....
+    },
+...
+}
+``` 
