@@ -116,7 +116,7 @@ The available options for these parameters are as follows:
 | windward_method | string | optional | modified-newtonian, straight-newtonian, tangent-cone, tangent-wedge | modified-newtonian | Specifies the pressure method to be used in the windward regions of the body |
 | leeward_method | string | optional | prandtl-meyer, none | prandtl-meyer | Specifies the pressure method to be used in the leeward regions of the body |
 | shielding_effects | logical | optional | true, false | true | Specifies whether shielding effects are to be considered in pressure calculations |
-| base_pressure | string | optional | gaubeaud, vacuum, none | Specifies the pressure method to be used in the base regions of the body |
+| base_pressure | string | optional | gaubeaud, vacuum, none | gaubeaud | Specifies the pressure method to be used in the base regions of the body |
 
 
 ## Output
