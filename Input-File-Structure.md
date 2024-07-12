@@ -10,8 +10,8 @@ example_input.json
     "flow": {
         "freestream_direction": [ 100.0, 0.0, -10.0 ],
         "mach_number" : 6.5,
-        "gamma" : 1.4
-
+        "gamma" : 1.4,
+        "altitude" : 25000
     },
     "geometry": {
         "file": "my_swept_wing.vtk",
@@ -22,6 +22,14 @@ example_input.json
     "solver": {
         "windward_method" : "modified-newtonian",
         "leeward_method" : "prandtl-meyer",
+    },
+    "heating": {
+        "gas_model" : "tabulated",
+        "use_rad_eq": false,
+        "t_wall": 300,
+        "streamline" : {
+            "sparse" : true
+        }
     },
     "output": {
         "body_file": "swept_wing_result.vtk",
@@ -59,6 +67,9 @@ The available options for each of these parameters are as follows:
 | beta | float | optional | arbitrary | 0.0 | Vehicle sideslip angle. Use in conjunction with "alpha" or "C_L" runs, if a non-zero sideslip is desired. If this option is specified, a nose axis and a pitch axis must be provided in the geometry section of the input file |
 | gamma | float | optional | arbitrary | 1.4 | Freestream ratio of specific heats. |
 | mach_number | float | required | > 1.0 | N/A | Freestream Mach number. |
+| altitude | float | either ('altitude', or 'p_inf' and 't_inf') required for viscous solutions | 0-100000 in meters | 0 | Altitude in meters |
+| p_inf | float | either ('altitude', or 'p_inf' and 't_inf') required for viscous solutions | positive | pressure at 0 m altitude | Pressure in Pa |
+| t_inf | float | either ('altitude', or 'p_inf' and 't_inf') required for viscous solutions | positive | temperature at 0 m altitude | Temperature in K |
 
 ### Geometry
 The geometry section tells HI-Mach where the mesh is stored and how it should be treated. It is structured as follows: 
