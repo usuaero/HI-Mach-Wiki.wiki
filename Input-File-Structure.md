@@ -129,6 +129,35 @@ The available options for these parameters are as follows:
 | shielding_effects | logical | optional | true, false | true | Specifies whether shielding effects are to be considered in pressure calculations |
 | base_pressure | string | optional | gaubeaud, vacuum, none | gaubeaud | Specifies the pressure method to be used in the base regions of the body |
 
+## Heating
+The solver section specifies how HI-Mach is to calculate the viscous forces and convective heating. This section is optional:
+
+```json
+{
+...
+    "heating": {
+        "props_file" : <PROPERTY FILE LOCATION>,
+        "gas_model": <GAS MODEL>,
+        "use_rad_eq" : <TRUE OR FALSE>,
+        "t_wall" : <WALL TEMPERATURE>,
+        "boundary_layer_model" : <BOUNDARY LAYER MODEL>,
+        "streamline" : {
+            "sparse" : <TRUE OR FALSE>
+        }
+    },
+...
+}
+```
+
+The available options for these parameters are as follows:
+| Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
+| --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
+| use_rad_eq | boolean | optional | True or False | False | Specifies whether to use radiation equilibrium for the wall condition |
+| eps_wall | float | optional | 0.0-1.0 | 0.7 | Specifies the emissivity of the wall for use with radiation equilibrium |
+| t_wall | float | optional | positive | 300 | Specifies the wall temperature in K for use with constant wall temperature |
+| gas_model | string | optional | 'ideal' or 'tabulated' | 'ideal' | The gas model to be used |
+| props_file | string | required if gas model is 'tabulated | N/A | none | The location of the gas properties file |
+| streamline.sparse | boolean | optional | True or False | False | Whether to use sparse streamlines or not |
 
 ## Output
 The output section tells HI-Mach where to store the solver results. It is structured as follows:
