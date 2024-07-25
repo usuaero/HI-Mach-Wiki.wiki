@@ -104,6 +104,7 @@ The available options for these parameters are as follows:
 | CG | vector | optional | arbitrary | [0.0, 0.0, 0.0] | Center of gravity location described in mesh coordinates. The reported moment coefficients will be about this point. |
 | nose_axis | string | required if flow specification given with "alpha" or "C_L"| "x+", "x-", "y+", "y-", "z+", "z-" | N/A | Direction of vector pointing out the nose, specified in mesh (global) coordinates |
 | pitch_axis | string | required if flow specification given with "alpha" or "C_L"| "x+", "x-", "y+", "y-", "z+", "z-" | N/A | Direction of vector about which positive pitch occurs, specified in mesh (global) coordinates |
+| curvature_cutoff | float | required if solver is "blended-curvature" | arbitrary | 0.0 | The curvature value above which the tangent wedge method will be used |
 
 ## Solver
 The solver section specifies how HI-Mach is to solve pressures on the body:
@@ -124,7 +125,7 @@ The solver section specifies how HI-Mach is to solve pressures on the body:
 The available options for these parameters are as follows:
 | Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
 | --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
-| windward_method | string | optional | modified-newtonian, straight-newtonian, tangent-cone, tangent-wedge | modified-newtonian | Specifies the pressure method to be used in the windward regions of the body |
+| windward_method | string | optional | modified-newtonian, straight-newtonian, tangent-cone, tangent-wedge, blended-curvature | modified-newtonian | Specifies the pressure method to be used in the windward regions of the body |
 | leeward_method | string | optional | prandtl-meyer, none | prandtl-meyer | Specifies the pressure method to be used in the leeward regions of the body |
 | shielding_effects | logical | optional | true, false | true | Specifies whether shielding effects are to be considered in pressure calculations |
 | base_pressure | string | optional | gaubeaud, vacuum, none | gaubeaud | Specifies the pressure method to be used in the base regions of the body |
