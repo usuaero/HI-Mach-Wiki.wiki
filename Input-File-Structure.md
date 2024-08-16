@@ -49,7 +49,7 @@ The flow section describes the freestream flow into which the mesh is inserted. 
 ```json
 {
     "flow" : {
-        "freestream_velocity" : [<X VELOCITY>, <Y VELOCITY>, <Z VELOCITY>],
+        "freestream_direction" : [<X VELOCITY>, <Y VELOCITY>, <Z VELOCITY>],
         "mach_number" : <MACH>,
         "gamma" : <GAMMA>,
         "alpha" : <ALPHA[RAD]>,
