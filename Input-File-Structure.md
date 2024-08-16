@@ -105,6 +105,9 @@ The available options for these parameters are as follows:
 | nose_axis | string | required if flow specification given with "alpha" or "C_L"| "x+", "x-", "y+", "y-", "z+", "z-" | N/A | Direction of vector pointing out the nose, specified in mesh (global) coordinates |
 | pitch_axis | string | required if flow specification given with "alpha" or "C_L"| "x+", "x-", "y+", "y-", "z+", "z-" | N/A | Direction of vector about which positive pitch occurs, specified in mesh (global) coordinates |
 | curvature_cutoff | float | required if solver is "blended-curvature" | non-negative | 0.0 | The curvature value above which the tangent wedge method will be used |
+| waverider | | optional | | | |
+| cone_angle | float | optional | non-negative and less than shock_angle | 0.0 | Solid cone angle in radians to be used for waverider analysis |
+| shock_angle | float | optional | non-negative | 0.0 | Shock angle in radians to be used for waverider analysis
 
 ## Solver
 The solver section specifies how HI-Mach is to solve pressures on the body:
