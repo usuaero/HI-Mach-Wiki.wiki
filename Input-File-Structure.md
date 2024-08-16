@@ -177,6 +177,7 @@ The available options for these parameters are as follows:
 | t_wall | float | optional | positive | 300 | Specifies the wall temperature in K for use with constant wall temperature |
 | gas_model | string | optional | 'ideal' or 'tabulated' | 'ideal' | The gas model to be used |
 | props_file | string | required if gas model is 'tabulated | N/A | none | The location of the gas properties file |
+| boundary_layer_model | string | optional | 'laminar', 'turbulent', or 'transition' | 'transition' | The boundary layer model to be used in heating and skin friction calculations |
 | streamline.sparse | boolean | optional | True or False | False | Whether to use sparse streamlines or not |
 
 ## Output
