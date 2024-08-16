@@ -92,6 +92,7 @@ The geometry section tells HI-Mach where the mesh is stored and how it should be
             "length": <LENGTH>,
             "CG": [<CENTER X>, <CENTER Y>, <CENTER Z>]
         },
+        "scale" : <SCALE FACTOR>
         "nose_axis": <'x-','x+','y-','y+','z-', or 'z+'>,
         "pitch_axis": <'x-','x+','y-','y+','z-', or 'z+'>,
         "curvature_cutoff": <CURVATURE VALUE>
