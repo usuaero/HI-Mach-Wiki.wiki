@@ -51,7 +51,12 @@ The flow section describes the freestream flow into which the mesh is inserted. 
     "flow" : {
         "freestream_velocity" : [<X VELOCITY>, <Y VELOCITY>, <Z VELOCITY>],
         "mach_number" : <MACH>,
-        "gamma" : <GAMMA>
+        "gamma" : <GAMMA>,
+        "alpha" : <ALPHA[RAD]>,
+        "beta" : <BETA[RAD]>,
+        "altitude" : <ALTUTUDE[m]>,
+        "p_inf" : <PRESSURE[Pa]>,
+        "t_inf" : <TEMPERATURE[K]>
     },
 ...
 }
