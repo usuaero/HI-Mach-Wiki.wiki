@@ -85,6 +85,10 @@ The geometry section tells HI-Mach where the mesh is stored and how it should be
             "area": <AREA>,
             "length": <LENGTH>,
             "CG": [<CENTER X>, <CENTER Y>, <CENTER Z>]
+        },
+        "waverider": {
+            "cone_angle": <CONE ANGLE>,
+            "shock_angle": <SHOCK ANGLE>
         }
     },
 ...
