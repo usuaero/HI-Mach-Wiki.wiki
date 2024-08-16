@@ -158,6 +158,7 @@ The solver section specifies how HI-Mach is to calculate the viscous forces and 
         "props_file" : <PROPERTY FILE LOCATION>,
         "gas_model": <GAS MODEL>,
         "use_rad_eq" : <TRUE OR FALSE>,
+        "eps_wall" : <WALL EMISSIVITY>,
         "t_wall" : <WALL TEMPERATURE>,
         "boundary_layer_model" : <BOUNDARY LAYER MODEL>,
         "streamline" : {
