@@ -86,6 +86,9 @@ The geometry section tells HI-Mach where the mesh is stored and how it should be
             "length": <LENGTH>,
             "CG": [<CENTER X>, <CENTER Y>, <CENTER Z>]
         },
+        "nose_axis": <'x-','x+','y-','y+','z-', or 'z+'>,
+        "pitch_axis": <'x-','x+','y-','y+','z-', or 'z+'>,
+        "curvature_cutoff": <CURVATURE VALUE>
         "waverider": {
             "cone_angle": <CONE ANGLE>,
             "shock_angle": <SHOCK ANGLE>
