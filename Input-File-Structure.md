@@ -178,7 +178,9 @@ The available options for these parameters are as follows:
 | gas_model | string | optional | 'ideal' or 'tabulated' | 'ideal' | The gas model to be used |
 | props_file | string | required if gas model is 'tabulated | N/A | none | The location of the gas properties file |
 | boundary_layer_model | string | optional | 'laminar', 'turbulent', or 'transition' | 'transition' | The boundary layer model to be used in heating and skin friction calculations |
+| use_eigenvalue_attachments | boolean | optional | True or False | True| Whether to include eigenvalue-calculated attachment lines. Conical frustra are incorrectly characterized by the eigenvalue method as attachment lines |
 | streamline.sparse | boolean | optional | True or False | False | Whether to use sparse streamlines or not |
+| streamline.streamline_file | string| optional | any | | Where to write out streamlines. If left empty, no streamline file is saved |
 
 ## Output
 The output section tells HI-Mach where to store the solver results. It is structured as follows:
