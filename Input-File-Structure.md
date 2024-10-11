@@ -179,6 +179,7 @@ The available options for these parameters are as follows:
 | props_file | string | required if gas model is 'tabulated | N/A | none | The location of the gas properties file |
 | boundary_layer_model | string | optional | 'laminar', 'turbulent', or 'transition' | 'transition' | The boundary layer model to be used in heating and skin friction calculations |
 | use_eigenvalue_attachments | boolean | optional | True or False | True| Whether to include eigenvalue-calculated attachment lines. Conical frustra are incorrectly characterized by the eigenvalue method as attachment lines |
+| use_mangler_factor | boolean | optional | True or False | True | Whether to use the mangler factor to approximate 3d effects |
 | streamline.sparse | boolean | optional | True or False | False | Whether to use sparse streamlines or not |
 | streamline.streamline_file | string| optional | any | | Where to write out streamlines. If left empty, no streamline file is saved |
 
