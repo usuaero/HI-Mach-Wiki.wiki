@@ -193,7 +193,10 @@ The output section tells HI-Mach where to store the solver results. It is struct
         "verbose" : <TRUE OR FALSE>,
         "body_file" : <PATH TO FILE>,
         "mirrored_body_file" : <PATH TO FILE>,
-        "report_file" : <PATH TO FILE>
+        "report_file" : <PATH TO FILE>,
+        "write_variables": {
+            "var_name": <TRUE OR FALSE>
+        }
     }
 }
 ```
@@ -206,6 +209,7 @@ The available options for these parameters are as follows:
 | body_file | string | optional | arbitrary | none | File location where the surface mesh results should be stored. If not given, surface mesh results will not be stored. |
 | mirrored_body_file | string | optional | arbitrary | none | File location where the mirrored surface mesh results should be stored.  If not given, mirrored surface mesh results will not be stored. |
 | report_file | string | optional | arbitrary | none | File location where a report on the output of the solver will be stored. If not given, a report will not be generated. **Must have the .json extension.** |
+| write_variables | dictionary | optional | arbitrary | none | If this variable is present, only the variables named in the dictionary and assigned 'true' will be written to the result vtk. Useful to minimize the result file size. |
 
 All these should be paths to the desired file relative to the current working directory, not the location of the HI-Mach executable.
 
