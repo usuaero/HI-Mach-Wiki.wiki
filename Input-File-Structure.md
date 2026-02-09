@@ -143,7 +143,7 @@ The solver section specifies how HI-Mach is to solve pressures on the body:
 The available options for these parameters are as follows:
 | Key | Value Type | Required or Optional | Allowable Values | Default Value | Description |
 | --- | ---------- | -------------------- | ---------------- | ------------- | ----------- |
-| windward_method | string | optional | modified-newtonian, straight-newtonian, tangent-cone, tangent-wedge, blended-curvature | modified-newtonian | Specifies the pressure method to be used in the windward regions of the body |
+| windward_method | string | optional | modified-newtonian, straight-newtonian, tangent-cone, tangent-wedge, blended-curvature, panel-by-panel | modified-newtonian | Specifies the pressure method to be used in the windward regions of the body |
 | leeward_method | string | optional | prandtl-meyer, none | prandtl-meyer | Specifies the pressure method to be used in the leeward regions of the body |
 | shielding_effects | logical | optional | true, false | true | Specifies whether shielding effects are to be considered in pressure calculations |
 | base_pressure | string | optional | gaubeaud, vacuum, none | gaubeaud | Specifies the pressure method to be used in the base regions of the body |
@@ -257,3 +257,21 @@ Anywhere HI-Mach requires a dictionary in the input file, the user has the optio
 ...
 }
 ```
+
+### Panel-By-Panel Pressure Method
+HI-Mach supports a panel-by-panel windward pressure method selection.
+This selection is only available for .surf geometry files.
+The pressure method is read from the "BC Flag" section of the .surf geometry.
+A panel is specified in the .surf format as
+v1 v2 v3 X X bc_flag
+By setting bc_flag, the user can switch between pressure methods in different regions.
+
+The available pressure methods are as follows:
+| BC Flag | Method Name            |
+|-------:|------------------------|
+| 1      | Modified Newtonian     |
+| 2      | Straight Newtonian     |
+| 3      | Tangent Wedge          |
+| 4      | Tangent Cone           |
+
+The default if no valid BC Flag is selected is Straight Newtonian
