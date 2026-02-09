@@ -258,20 +258,27 @@ Anywhere HI-Mach requires a dictionary in the input file, the user has the optio
 }
 ```
 
-### Panel-By-Panel Pressure Method
-HI-Mach supports a panel-by-panel windward pressure method selection.
-This selection is only available for .surf geometry files.
-The pressure method is read from the "BC Flag" section of the .surf geometry.
-A panel is specified in the .surf format as
+### Panel-by-Panel Pressure Method
+
+HI-Mach supports a **panel-by-panel windward pressure method** selection.  
+This selection is only available for `.surf` geometry files.
+
+The pressure method is read from the **“BC Flag”** field of the `.surf` geometry.
+
+A panel is specified in the `.surf` format as:
+```
 v1 v2 v3 X X bc_flag
-By setting bc_flag, the user can switch between pressure methods in different regions.
+```
+
+By setting `bc_flag`, the user can switch between pressure methods in different regions of the surface.
 
 The available pressure methods are as follows:
-| BC Flag | Method Name            |
-|-------:|------------------------|
-| 1      | Modified Newtonian     |
-| 2      | Straight Newtonian     |
-| 3      | Tangent Wedge          |
-| 4      | Tangent Cone           |
 
-The default if no valid BC Flag is selected is Straight Newtonian
+| BC Flag | Method Name        |
+|-------:|--------------------|
+| 1      | Modified Newtonian |
+| 2      | Straight Newtonian |
+| 3      | Tangent Wedge      |
+| 4      | Tangent Cone       |
+
+If no valid **BC Flag** is specified, the default method is **Straight Newtonian**.
