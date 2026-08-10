@@ -15,6 +15,24 @@ The following data are contained in the body vtk file:
 | theta | Cell | Panel inclination angle. |
 | shielded | Cell | Number of vertices of each windward panel which are shielded by other upstream panels. |
 | separation | Cell | Whether a panel is considered a base region. |
+| M_e | Cell | Boundary layer edge Mach Number |
+| P_surf | Cell | Dimensional surface pressure [Pa] |
+| Re_ref | Cell | Boundary layer running length Reynolds number evaluated at reference temperature |
+| T_e | Cell | Boundary layer edge temperature [K] |
+| T_w | Cell | Wall temperature [K] |
+| a_l_dir | Cell | Direction of attachment line on stagnation panels |
+| attachment_lines | Cell | Identifies attachment lines. 1: true, 0: false |
+| h_w | Cell | Wall enthalpy |
+| k_1 | Cell | Principal curvature |
+| k_2 | Cell | Secondary curvature |
+| k_attach | Cell | Curvature in attachment line direction |
+| k_perp | Cell | Curvature perpendicular to attachment line |
+| q_w | Cell | Surface heat flux [w/cm^2] |
+| running_lengths | Cell | Streamline length [m] |
+| streamline_origin | Cell | Index of stagnation panel that streamline originated from |
+| tau_w | Cell | Wall sheer stress |
+| turbulent | Cell | Boundary layer turbulence status. 1: turbulent, 0: laminar |
+
 
 ## Report File
 The report file contains general information about the case, how and when it was run, the results and timing, and the input used. If multiple cases were run, the report file will contain results for each case.
